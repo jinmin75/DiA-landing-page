@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+  <title id="title">DiA logo</title>
+  <desc id="desc">DiA wordmark with the slogan Design Trends, Develop Values</desc>
+  <g fill="none" fill-rule="evenodd">
+    <text x="80" y="360" fill="#203F63" font-family="Arial Black, Arial, sans-serif" font-size="345" font-weight="900" letter-spacing="-18">D</text>
+    <circle cx="535" cy="128" r="72" fill="#F5A000"/>
+    <rect x="455" y="220" width="160" height="180" rx="28" fill="#F5A000"/>
+    <text x="660" y="360" fill="#203F63" font-family="Arial Black, Arial, sans-serif" font-size="345" font-weight="900" letter-spacing="-18">A</text>
+    <text x="550" y="505" text-anchor="middle" fill="#203F63" font-family="Arial Black, Arial, sans-serif" font-size="55" font-weight="900" letter-spacing="-1">Design Trends, Develop Values</text>
+  </g>
+</svg>

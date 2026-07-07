@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 360" role="img" aria-labelledby="title desc">
+  <title id="title">DiA</title>
+  <desc id="desc">DiA wordmark</desc>
+  <g fill="none" fill-rule="evenodd">
+    <text x="40" y="315" fill="#203F63" font-family="Arial Black, Arial, sans-serif" font-size="330" font-weight="900" letter-spacing="-18">D</text>
+    <circle cx="460" cy="85" r="68" fill="#F5A000"/>
+    <rect x="386" y="178" width="148" height="170" rx="27" fill="#F5A000"/>
+    <text x="580" y="315" fill="#203F63" font-family="Arial Black, Arial, sans-serif" font-size="330" font-weight="900" letter-spacing="-18">A</text>
+  </g>
+</svg>
