@@ -9,8 +9,8 @@ export function Hero() {
     >
       <HeroBackdrop />
 
-      <div className="relative z-10 mx-auto flex min-h-[86vh] max-w-7xl flex-col justify-center px-5 py-24 sm:px-8 lg:py-32">
-        <div className="max-w-3xl">
+      <div className="pointer-events-none relative z-10 mx-auto flex min-h-[86vh] max-w-7xl flex-col justify-center px-5 py-24 sm:px-8 lg:py-32">
+        <div className="pointer-events-auto max-w-3xl">
           <p className="inline-block rounded-full border border-ivory/20 bg-white/5 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-ivory/80 backdrop-blur-sm sm:text-xs">
             {heroCopy.announcement}
           </p>
