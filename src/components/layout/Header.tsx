@@ -18,7 +18,7 @@ export function Header() {
           </Link>
         </div>
       </div>
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
         <Link href="/#home" className="flex min-w-0 items-center" aria-label="DiA home">
           <Image
             src="/images/dia-logo-official.png"
@@ -26,7 +26,7 @@ export function Header() {
             width={1683}
             height={1014}
             priority
-            className="h-11 w-auto sm:h-12"
+            className="h-14 w-auto sm:h-16"
           />
         </Link>
         <nav className="hidden items-center gap-6 lg:flex" aria-label="주요 섹션">
