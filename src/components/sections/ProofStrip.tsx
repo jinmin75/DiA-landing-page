@@ -6,7 +6,7 @@ export function ProofStrip() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
           <div>
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">검증된 적용 분야</p>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">적용 분야</p>
             <h2 className="mt-3 text-2xl font-bold leading-tight text-navy sm:text-3xl">
               여러 현장에서 AI 교육을 진행해 왔습니다.
             </h2>

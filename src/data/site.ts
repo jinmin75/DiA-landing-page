@@ -67,8 +67,8 @@ export const sectionCopy = {
 };
 
 export const proofStats = [
-  { value: "2025-2026", label: "교육 경험" },
-  { value: "7+", label: "교육 분야" },
+  { value: "9곳", label: "교육 진행 기관·현장" },
+  { value: "7개", label: "분야별 교육 트랙" },
   { value: "3단계", label: "이해 → 실습 → 적용" },
 ];
 export const operatingModelFeatures = [
@@ -95,9 +95,9 @@ export const operatingModelFeatures = [
 ];
 
 export const modelStats = [
-  { value: "7+", label: "분야별 교육" },
-  { value: "맞춤 설계", label: "교육, 컨설팅, 자동화" },
-  { value: "사람 중심", label: "판단은 사람이 합니다" },
+  { value: "3영역", label: "교육 · 컨설팅 · 자동화 구축" },
+  { value: "4단계", label: "진단 → 설계 → 실습 → 자료 정리" },
+  { value: "1순위", label: "사람의 검토와 책임" },
 ];
 
 export const systemCapabilities = [
@@ -192,7 +192,7 @@ export const promoHighlights = [
 ];
 
 export const stickyCta = {
-  label: "우리 현장에 맞는 AI 교육이 필요하다면",
+  label: "우리 일에 맞는 AI 교육이 필요하다면",
   cta: "상담 문의",
 };
 
@@ -358,7 +358,7 @@ export const services = [
     title: "AI 도구 제작 상담",
     kicker: "필요할 때 구축",
     description:
-      "검증된 교육 흐름을 웹앱과 플랫폼 구상으로 확장합니다.",
+      "실제 교육에서 다듬은 흐름을 웹앱과 플랫폼 구상으로 확장합니다.",
     items: ["맞춤형 웹앱 기획", "AI 교육 도구 실험", "연구·콘텐츠 플랫폼 상담"],
     output: "웹앱 구상안, 화면 초안, 운영 기준",
   },
@@ -459,16 +459,19 @@ export const principles = [
 ];
 
 export const founderPoints = [
-  "교육, 연구, 복지, 사역 현장의 언어를 이해합니다.",
+  "교육, 연구, 복지, 사역을 직접 해 본 경험으로 이해합니다.",
   "AI를 수업, 행정, 연구, 콘텐츠 업무에 맞게 풀어냅니다.",
-  "현장이 이해하고 계속 사용할 수 있는 언어로 설명합니다.",
+  "듣는 분이 이해하고 계속 쓸 수 있는 말로 설명합니다.",
 ];
 
 export const contactCopy = {
   title: "우리 조직에 맞는 AI 교육이 필요하신가요?",
   description:
     "분야와 대상을 알려주시면 교육 방식, 상담 범위, 예상 결과물을 정리해 드립니다.",
-  email: "alive@dia-io.com",
-  altEmail: "pentecostmaster@gmail.com",
-  cta: "상담 메일 보내기",
+  note: "간단한 사전 인터뷰를 작성해 주시면, 내용을 검토한 뒤 회신드립니다.",
+  cta: "사전 인터뷰 신청하기",
+};
+
+export const interviewForm = {
+  url: "https://forms.gle/YxNWbtomWXWGR7B4A",
 };

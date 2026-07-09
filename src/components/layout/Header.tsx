@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { navItems } from "@/data/site";
+import { interviewForm, navItems } from "@/data/site";
 
 const toHomeAnchor = (href: string) => (href.startsWith("#") ? `/${href}` : href);
 
@@ -40,12 +40,14 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <Link
-          href="/#contact"
+        <a
+          href={interviewForm.url}
+          target="_blank"
+          rel="noopener noreferrer"
           className="shrink-0 rounded-full bg-ink px-4 py-2 text-sm font-bold text-ivory transition hover:bg-navy"
         >
           상담 문의
-        </Link>
+        </a>
       </div>
       <nav
         className="flex gap-2 overflow-x-auto border-t border-ink/10 bg-white px-5 py-2 sm:px-8 lg:hidden"

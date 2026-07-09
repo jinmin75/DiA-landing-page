@@ -17,7 +17,7 @@ export function Footer() {
           </div>
           <p className="mt-5 text-base font-bold text-ivory">DiA AI Edu. Solution</p>
           <p className="mt-2 max-w-sm text-sm leading-6">
-            지능적으로 개발하고, 진정성 있게 적용합니다.
+            트렌드를 읽고, 가치를 만듭니다.
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

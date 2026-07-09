@@ -6,7 +6,7 @@ export function AfterWorkshop() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <div>
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">교육 후에도 남는 것</p>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">교육 그 다음</p>
             <h2 className="mt-4 font-display text-4xl leading-tight text-navy sm:text-5xl">
               배운 내용을 바로 쓰게 합니다.
             </h2>
@@ -33,7 +33,7 @@ export function AfterWorkshop() {
             </p>
           </div>
           <div className="rounded-lg bg-ink p-7 text-ivory shadow-soft">
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">민감한 현장을 위한 기준</p>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">안전한 사용 기준</p>
             <h3 className="mt-4 text-3xl font-bold leading-tight">민감한 현장일수록 기준이 필요합니다.</h3>
             <div className="mt-6 grid gap-3">
               {platformPrinciples.map((principle) => (

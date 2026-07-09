@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ContactCTA } from "@/components/sections/ContactCTA";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
-import { sessionPages } from "@/data/site";
+import { interviewForm, sessionPages } from "@/data/site";
 
 type SessionPageProps = {
   params: Promise<{ slug: string }>;
@@ -124,12 +124,14 @@ export default async function SessionDetailPage({ params }: SessionPageProps) {
                   <p className="text-sm font-bold uppercase tracking-[0.16em] text-teal">진행 방식</p>
                   <h2 className="mt-3 text-3xl font-bold text-navy">운영 방식</h2>
                   <p className="mt-5 leading-8 text-ink/70">{session.format}</p>
-                  <Link
-                    href="#contact"
+                  <a
+                    href={interviewForm.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="mt-8 inline-flex rounded-full bg-ink px-6 py-3 text-sm font-bold text-ivory transition hover:bg-navy"
                   >
                     이 교육 문의하기
-                  </Link>
+                  </a>
                 </div>
               </section>
             </div>

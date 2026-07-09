@@ -1,4 +1,4 @@
-import { heroCopy } from "@/data/site";
+import { heroCopy, interviewForm } from "@/data/site";
 import { HeroBackdrop } from "@/components/three/HeroBackdrop";
 
 export function Hero() {
@@ -29,7 +29,9 @@ export function Hero() {
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a
-              href="#contact"
+              href={interviewForm.url}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-full bg-[#F5A000] px-6 py-3 text-sm font-bold text-ink transition hover:bg-[#ffb42a]"
             >
               {heroCopy.primaryCta}
