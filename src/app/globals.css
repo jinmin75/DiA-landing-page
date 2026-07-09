@@ -21,8 +21,18 @@ body {
 body {
   background: #201f24;
   color: #201f24;
-  font-family: Pretendard, "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif;
+  font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif;
   text-rendering: optimizeLegibility;
+  /* 한글 어절 단위 줄바꿈 — 단어 중간이 잘리지 않게 */
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* 제목 행 길이 균형 — 어색한 줄바꿈 방지 */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
 }
 
 a {

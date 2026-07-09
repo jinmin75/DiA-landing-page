@@ -14,7 +14,7 @@ export function ProofStrip() {
           <div className="grid gap-3 sm:grid-cols-3">
             {proofStats.map((stat) => (
               <div key={stat.label} className="rounded-md border border-ink/10 bg-ivory px-5 py-4">
-                <p className="font-display text-3xl text-navy">{stat.value}</p>
+                <p className="font-display text-3xl font-extrabold tracking-tight text-navy">{stat.value}</p>
                 <p className="mt-1 text-sm font-semibold text-ink/60">{stat.label}</p>
               </div>
             ))}

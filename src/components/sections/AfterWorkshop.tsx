@@ -7,7 +7,7 @@ export function AfterWorkshop() {
         <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">교육 그 다음</p>
-            <h2 className="mt-4 font-display text-4xl leading-tight text-navy sm:text-5xl">
+            <h2 className="mt-4 font-display text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl">
               배운 내용을 바로 쓰게 합니다.
             </h2>
             <p className="mt-5 text-lg leading-8 text-ink/70">

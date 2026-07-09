@@ -18,7 +18,9 @@ const config: Config = {
         violet: "#8066FF",
       },
       fontFamily: {
+        // 전체 단일 서체(Pretendard Variable) — 제목 위계는 굵기·자간으로 구분
         sans: [
+          "Pretendard Variable",
           "Pretendard",
           "Noto Sans KR",
           "Apple SD Gothic Neo",
@@ -26,9 +28,12 @@ const config: Config = {
           "sans-serif",
         ],
         display: [
-          "Georgia",
-          "Times New Roman",
-          "serif",
+          "Pretendard Variable",
+          "Pretendard",
+          "Noto Sans KR",
+          "Apple SD Gothic Neo",
+          "system-ui",
+          "sans-serif",
         ],
       },
       boxShadow: {

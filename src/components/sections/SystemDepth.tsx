@@ -6,7 +6,7 @@ export function SystemDepth() {
       <div className="mx-auto max-w-7xl">
         <div className="max-w-3xl">
           <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">제공 내용</p>
-          <h2 className="mt-4 font-display text-4xl leading-tight text-navy sm:text-5xl">
+          <h2 className="mt-4 font-display text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl">
             강의보다 중요한 것은 실제로 쓰는 자료입니다.
           </h2>
           <p className="mt-5 text-lg leading-8 text-ink/70">{sectionCopy.services.description}</p>

@@ -48,7 +48,7 @@ export default async function SessionDetailPage({ params }: SessionPageProps) {
               분야별 교육으로 돌아가기
             </Link>
             <p className="mt-8 text-sm font-bold uppercase tracking-[0.18em] text-teal">{session.label}</p>
-            <h1 className="mt-5 max-w-4xl font-display text-4xl leading-tight sm:text-6xl">
+            <h1 className="mt-5 max-w-4xl font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl">
               {session.title}
             </h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-mist/75">{session.summary}</p>
@@ -100,7 +100,7 @@ export default async function SessionDetailPage({ params }: SessionPageProps) {
                 <div className="mt-6 grid gap-3 sm:grid-cols-2">
                   {session.modules.map((module, index) => (
                     <div key={module} className="rounded-md border border-ink/10 p-5">
-                      <p className="font-display text-3xl text-teal">{String(index + 1).padStart(2, "0")}</p>
+                      <p className="font-display text-3xl font-bold text-teal">{String(index + 1).padStart(2, "0")}</p>
                       <p className="mt-3 text-lg font-bold text-navy">{module}</p>
                     </div>
                   ))}

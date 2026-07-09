@@ -6,7 +6,7 @@ export function PromoHighlights() {
       <div className="mx-auto grid max-w-7xl gap-4 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
         <div>
           <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">교육이 남기는 것</p>
-          <h2 className="mt-3 font-display text-3xl leading-tight text-navy sm:text-4xl">
+          <h2 className="mt-3 font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-4xl">
             교육 후에도 바로 쓰는 결과물을 만듭니다.
           </h2>
         </div>

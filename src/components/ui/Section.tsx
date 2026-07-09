@@ -27,7 +27,7 @@ export function Section({ id, eyebrow, title, description, children, tone = "lig
               </p>
             )}
             {title && (
-              <h2 className="font-display text-4xl leading-tight text-inherit sm:text-5xl">
+              <h2 className="font-display text-4xl font-bold leading-tight tracking-tight text-inherit sm:text-5xl">
                 {title}
               </h2>
             )}

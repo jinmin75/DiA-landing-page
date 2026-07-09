@@ -12,7 +12,7 @@ export function FounderTeam() {
     >
       <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-stretch">
         <div className="rounded-lg border border-white/10 bg-white/[0.06] p-7">
-          <p className="font-display text-5xl text-ivory">DiA</p>
+          <p className="font-display text-5xl font-extrabold tracking-tight text-ivory">DiA</p>
           <p className="mt-4 text-sm font-semibold uppercase tracking-[0.18em] text-teal">
             Design Trends, Develop Values
           </p>

@@ -7,7 +7,7 @@ export function OperatingModel() {
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">DiA가 돕는 방식</p>
-            <h2 className="mt-5 font-display text-4xl leading-tight sm:text-5xl">
+            <h2 className="mt-5 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
               우리 일에 맞는 AI 활용법을 찾습니다.
             </h2>
             <p className="mt-6 text-lg leading-8 text-mist/70">
@@ -24,7 +24,7 @@ export function OperatingModel() {
           <div className="grid gap-4 sm:grid-cols-2">
             {operatingModelFeatures.map((feature, index) => (
               <article key={feature.title} className="rounded-lg border border-white/10 bg-white/[0.07] p-6">
-                <p className="font-display text-3xl text-teal">{String(index + 1).padStart(2, "0")}</p>
+                <p className="font-display text-3xl font-bold text-teal">{String(index + 1).padStart(2, "0")}</p>
                 <h3 className="mt-5 text-2xl font-bold leading-tight text-ivory">{feature.title}</h3>
                 <p className="mt-4 leading-7 text-mist/65">{feature.description}</p>
               </article>
@@ -35,7 +35,7 @@ export function OperatingModel() {
         <div className="mt-12 grid gap-4 border-t border-white/10 pt-8 sm:grid-cols-3">
           {modelStats.map((stat) => (
             <div key={stat.label}>
-              <p className="font-display text-4xl text-ivory sm:text-5xl">{stat.value}</p>
+              <p className="font-display text-4xl font-extrabold tracking-tight text-ivory sm:text-5xl">{stat.value}</p>
               <p className="mt-2 text-sm font-bold uppercase tracking-[0.14em] text-mist/55">{stat.label}</p>
             </div>
           ))}

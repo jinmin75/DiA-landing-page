@@ -19,7 +19,7 @@ export function Hero() {
             {heroCopy.eyebrow}
           </p>
 
-          <h1 className="mt-5 max-w-4xl font-display text-5xl leading-[1.03] text-ivory drop-shadow-[0_2px_20px_rgba(0,0,0,0.35)] sm:text-6xl lg:text-7xl">
+          <h1 className="mt-5 max-w-4xl font-display text-5xl font-extrabold leading-[1.1] tracking-tight text-ivory drop-shadow-[0_2px_20px_rgba(0,0,0,0.35)] sm:text-6xl lg:text-7xl">
             {heroCopy.title}
           </h1>
 
