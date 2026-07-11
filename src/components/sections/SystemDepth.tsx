@@ -1,6 +1,7 @@
 import { sectionCopy, systemCapabilities } from "@/data/site";
 import { Reveal, RevealItem } from "@/components/scroll/Reveal";
 import { CollectTrigger } from "@/components/scroll/CollectTrigger";
+import { QuoteHighlight } from "@/components/scroll/QuoteHighlight";
 
 export function SystemDepth() {
   return (
@@ -30,13 +31,7 @@ export function SystemDepth() {
           </div>
         </Reveal>
 
-        <Reveal>
-          <div className="mt-10 rounded-lg border border-ink/10 bg-ink p-6 text-ivory sm:p-8">
-            <p className="max-w-4xl text-2xl font-bold leading-snug">
-              DiA의 목표는 좋은 강의가 아니라, 교육 뒤에도 계속 쓰이는 자료와 습관입니다.
-            </p>
-          </div>
-        </Reveal>
+        <QuoteHighlight />
 
         <CollectTrigger id="templates" />
       </div>

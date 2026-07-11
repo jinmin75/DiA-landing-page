@@ -1,5 +1,6 @@
 import { contactCopy, interviewForm } from "@/data/site";
 import { Reveal } from "@/components/scroll/Reveal";
+import { CtaArtifacts } from "@/components/scroll/CtaArtifacts";
 
 export function ContactCTA() {
   return (
@@ -11,6 +12,7 @@ export function ContactCTA() {
               <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">상담 문의</p>
               <h2 className="mt-5 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">{contactCopy.title}</h2>
               <p className="mt-6 max-w-3xl text-lg leading-8 text-mist/75">{contactCopy.description}</p>
+              <CtaArtifacts />
               <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a
                   href={interviewForm.url}

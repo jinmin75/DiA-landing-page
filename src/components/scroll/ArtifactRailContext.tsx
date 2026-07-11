@@ -85,3 +85,10 @@ export function useRailActions(): RailActions {
   if (!context) throw new Error("useRailActions는 ArtifactRailProvider 안에서만 쓸 수 있습니다.");
   return context;
 }
+
+/**
+ * 컨텍스트 외부에서 안전하게 호출 가능한 훅. 없으면 null 반환.
+ */
+export function useSafeRailActions(): RailActions | null {
+  return useContext(RailActionsContext);
+}
