@@ -4,7 +4,6 @@ import {
   createContext,
   useCallback,
   useContext,
-  useEffect,
   useMemo,
   useState,
   type ReactNode,
@@ -41,13 +40,6 @@ export function ArtifactRailProvider({ children }: { children: ReactNode }) {
   const [resolved, setResolved] = useState(false);
   const [visible, setVisible] = useState(false);
 
-  // 모션 축소 설정: 수집 연출 없이 완성 상태를 정적으로 보여준다 (스펙 '정적 표시' 상향)
-  useEffect(() => {
-    if (reduced) {
-      setCollected(railArtifacts.map((artifact) => artifact.id));
-    }
-  }, [reduced]);
-
   const collect = useCallback((id: RailArtifactId) => {
     setCollected((prev) => (prev.includes(id) ? prev : [...prev, id]));
   }, []);
@@ -58,9 +50,16 @@ export function ArtifactRailProvider({ children }: { children: ReactNode }) {
 
   const resolve = useCallback(() => setResolved(true), []);
 
+  // 모션 축소 설정: 수집 연출 없이 완성 상태를 정적으로 노출한다(스펙 '정적 표시' 상향).
+  // effect+setState 대신 파생값으로 계산해 캐스케이딩 렌더를 피한다.
   const state = useMemo(
-    () => ({ collected, pulsing, resolved, visible }),
-    [collected, pulsing, resolved, visible],
+    () => ({
+      collected: reduced ? railArtifacts.map((artifact) => artifact.id) : collected,
+      pulsing,
+      resolved,
+      visible,
+    }),
+    [reduced, collected, pulsing, resolved, visible],
   );
   const actions = useMemo(
     () => ({ collect, setPulsing, resolve, collectAll, setVisible }),
