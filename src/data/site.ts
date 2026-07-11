@@ -11,7 +11,7 @@ export const navItems = [
 export const heroCopy = {
   announcement: "교육·사역·공공·비즈니스를 위한 DiA",
   eyebrow: "AI 교육과 업무자동화 컨설팅",
-  title: "AI를 우리 일에 맞게 쓰도록 돕습니다.",
+  title: "AI를 현장에서 최적의 방식으로 활용할 수 있도록 돕습니다.",
   description:
     "강의로 끝나지 않습니다. 교육, 업무 진단, 템플릿, 자동화 기준을 현장에 맞게 정리해 드립니다.",
   primaryCta: "상담 문의하기",
@@ -21,9 +21,9 @@ export const heroCopy = {
 export const sectionCopy = {
   problem: {
     eyebrow: "왜 필요한가",
-    title: "도구를 알아도 일은 그대로일 수 있습니다.",
+    title: "AI 도구를 알아도 막상 도움이 되지 않습니다.",
     description:
-      "우리 업무에 맞는 기준과 흐름이 없으면 AI는 금방 멈춥니다.",
+      "우리 업무에 맞는 기준과 흐름이 없으면 AI는 값비싼 취미일 뿐입니다.",
   },
   sessions: {
     eyebrow: "분야별 교육",
@@ -73,7 +73,7 @@ export const proofStats = [
 ];
 export const operatingModelFeatures = [
   {
-    title: "현장의 언어를 읽습니다",
+    title: "최적의 AI 활용법을 찾습니다.",
     description:
       "목표, 반복 업무, 민감정보, 검토 책임부터 정리합니다.",
   },
@@ -96,8 +96,8 @@ export const operatingModelFeatures = [
 
 export const modelStats = [
   { value: "3영역", label: "교육 · 컨설팅 · 자동화 구축" },
-  { value: "4단계", label: "진단 → 설계 → 실습 → 자료 정리" },
-  { value: "1순위", label: "사람의 검토와 책임" },
+  { value: "4단계", label: "진단 → 설계 → 실습 → 성과" },
+  { value: "1순위", label: "검토와 책임" },
 ];
 
 export const systemCapabilities = [
@@ -198,19 +198,19 @@ export const stickyCta = {
 
 export const problems = [
   {
-    title: "도구를 배워도 업무가 그대로입니다.",
+    title: "도구를 배워도 업무가 더 복잡해지거나 그대로입니다.",
     description:
-      "업무 흐름과 연결되지 않으면 변화는 오래가지 않습니다.",
+      "업무 흐름과 연결되지 않으면 변화는 무의미합니다.",
   },
   {
-    title: "분야마다 민감도와 언어가 다릅니다.",
+    title: "분야마다 최적의 접근법이 다릅니다.",
     description:
-      "학교, 교회, 공공기관, 비즈니스는 책임과 언어가 다릅니다.",
+      "학교, 교회, 공공기관, 비즈니스는 목적과 목표에 따라 접근 방식이 다릅니다.",
   },
   {
     title: "자동화에는 기준과 검증이 필요합니다.",
     description:
-      "반복을 줄이되, 검토와 최종 판단은 남겨야 합니다.",
+      "반복을 줄이되, 정밀한 검토와 최종 판단 루프가 중요합니다.",
   },
 ];
 

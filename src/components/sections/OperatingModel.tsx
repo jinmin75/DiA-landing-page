@@ -8,9 +8,9 @@ export function OperatingModel() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
           <Reveal>
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">DiA가 돕는 방식</p>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-teal">DiA가 함께하면</p>
             <h2 className="mt-5 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-              우리 일에 맞는 AI 활용법을 찾습니다.
+              현장을 먼저 이해하고 필요를 분석합니다
             </h2>
             <p className="mt-6 text-lg leading-8 text-mist/70">
               먼저 현장의 일을 듣고, 반복 업무와 검토가 필요한 일을 나눈 뒤, 교육과 자료로 정리합니다.
