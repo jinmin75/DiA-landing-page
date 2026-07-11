@@ -96,7 +96,7 @@ ContactCTA 뷰포트 진입 시: 데스크톱 — 레일 칩들이 CTA 카드 �
 
 ## 7. 성능 예산과 규율
 
-- 추가 JS: LazyMotion(domAnimation) 기준 gzip 15~18KB 이내. `motion/react`의 `m` 컴포넌트만 사용(`motion` 전체 import 금지).
+- 추가 JS: LazyMotion(domAnimation) 기준 gzip 15~18KB를 목표했으나 **실측 +57KB**(랜딩 첫 로드 194.8→251.4KB gzip). 원인: Next 16 Turbopack이 motion 내부를 문서 수준으로 트리셰이킹하지 못함(번들에 drag·projection 계열 코드 포함 확인). 완화 시도 2종 무효: `optimizePackageImports`(변화 없음), 기능 묶음 비동기 로딩(프리로드로 상쇄). 수용 근거: 이 페이지의 지배 자산은 3.5MB Spline 씬이고 JS 증가분은 정적 CDN 캐시 대상. 후속 옵션: 무의존(IntersectionObserver+CSS) 경량화 리팩터. `motion/react`의 `m` 컴포넌트만 사용(`motion` 전체 import 금지)은 유지.
 - 애니메이션 속성: `transform`·`opacity`·`clip-path`만. 레이아웃 속성(width/height/top/margin) 애니메이션 금지.
 - 스크롤 처리: 직접 스크롤 리스너 금지. Motion `useScroll`(rAF 일괄 처리)과 IntersectionObserver만 사용.
 - `will-change`: 활성 장면 요소에만 부여, 장면 종료 시 해제.
