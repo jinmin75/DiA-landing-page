@@ -1,5 +1,6 @@
 import { afterWorkshopItems, platformPrinciples } from "@/data/site";
 import { Reveal, RevealItem } from "@/components/scroll/Reveal";
+import { CollectTrigger } from "@/components/scroll/CollectTrigger";
 
 export function AfterWorkshop() {
   return (
@@ -57,6 +58,8 @@ export function AfterWorkshop() {
             </RevealItem>
           </div>
         </Reveal>
+
+        <CollectTrigger id="checklist" />
       </div>
     </section>
   );

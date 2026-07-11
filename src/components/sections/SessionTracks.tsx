@@ -2,6 +2,7 @@ import Link from "next/link";
 import { sectionCopy, sessionPages } from "@/data/site";
 import { Section } from "@/components/ui/Section";
 import { Reveal, RevealItem } from "@/components/scroll/Reveal";
+import { CollectTrigger } from "@/components/scroll/CollectTrigger";
 
 export function SessionTracks() {
   return (
@@ -61,6 +62,8 @@ export function SessionTracks() {
           ))}
         </div>
       </Reveal>
+
+      <CollectTrigger id="curriculum" />
     </Section>
   );
 }

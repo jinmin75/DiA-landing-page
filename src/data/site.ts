@@ -475,3 +475,19 @@ export const contactCopy = {
 export const interviewForm = {
   url: "https://forms.gle/YxNWbtomWXWGR7B4A",
 };
+
+// '남는 것' 레일 — 스크롤을 내릴수록 쌓이는 산출물 칩.
+// 순서는 processSteps 01~04와 1:1 대응한다(장면 2 공명 계약).
+export const railArtifacts = [
+  { id: "diagnosis", label: "현장 진단 메모" },
+  { id: "curriculum", label: "맞춤 커리큘럼" },
+  { id: "templates", label: "실습 자료·템플릿" },
+  { id: "checklist", label: "안전 사용 체크리스트" },
+] as const;
+
+export type RailArtifactId = (typeof railArtifacts)[number]["id"];
+
+export const railCopy = {
+  label: "남는 것",
+  ctaListTitle: "이 과정에서 남는 것",
+};

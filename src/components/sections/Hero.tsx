@@ -1,10 +1,11 @@
 "use client";
 
 import { useRef } from "react";
-import { m, useScroll, useTransform } from "motion/react";
+import { m, useScroll, useTransform, useMotionValueEvent } from "motion/react";
 import { heroCopy, interviewForm } from "@/data/site";
 import { HeroBackdrop } from "@/components/three/HeroBackdrop";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { useRailActions } from "@/components/scroll/ArtifactRailContext";
 
 /**
  * 장면 1 — 히어로 스크럽 전환. 히어로를 지나는 스크롤 진행률(0~1)에 따라
@@ -18,6 +19,13 @@ export function Hero() {
   const { scrollYProgress } = useScroll({
     target: sectionRef,
     offset: ["start start", "end start"],
+  });
+
+  const { setVisible } = useRailActions();
+
+  // 히어로 60% 통과 시 레일 등장(스펙 §4) — 되돌리면 다시 숨김. 모션 축소 시에도 동작(정적 레일 표시 신호)
+  useMotionValueEvent(scrollYProgress, "change", (v) => {
+    setVisible(v >= 0.6);
   });
 
   const sceneScale = useTransform(scrollYProgress, [0, 1], [1, 1.06]);

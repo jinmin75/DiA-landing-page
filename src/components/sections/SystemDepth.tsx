@@ -1,5 +1,6 @@
 import { sectionCopy, systemCapabilities } from "@/data/site";
 import { Reveal, RevealItem } from "@/components/scroll/Reveal";
+import { CollectTrigger } from "@/components/scroll/CollectTrigger";
 
 export function SystemDepth() {
   return (
@@ -36,6 +37,8 @@ export function SystemDepth() {
             </p>
           </div>
         </Reveal>
+
+        <CollectTrigger id="templates" />
       </div>
     </section>
   );

@@ -1,5 +1,6 @@
 import { modelStats, operatingModelFeatures } from "@/data/site";
 import { Reveal, RevealItem } from "@/components/scroll/Reveal";
+import { CollectTrigger } from "@/components/scroll/CollectTrigger";
 
 export function OperatingModel() {
   return (
@@ -47,6 +48,8 @@ export function OperatingModel() {
             ))}
           </div>
         </Reveal>
+
+        <CollectTrigger id="diagnosis" />
       </div>
     </section>
   );

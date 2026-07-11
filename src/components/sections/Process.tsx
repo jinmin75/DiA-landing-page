@@ -2,8 +2,9 @@
 
 import { useRef, useState } from "react";
 import { m, useScroll, useMotionValueEvent } from "motion/react";
-import { processSteps, sectionCopy } from "@/data/site";
+import { processSteps, railArtifacts, sectionCopy } from "@/data/site";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { useRailActions } from "@/components/scroll/ArtifactRailContext";
 
 /** 단계 점등 임계값 — 진행률 4등분 구간의 시작점 (Task 5의 칩 공명과 공유하는 계약) */
 const STEP_THRESHOLDS = [0.05, 0.3, 0.55, 0.8];
@@ -28,8 +29,17 @@ export function Process() {
     offset: ["start start", "end end"],
   });
 
+  const { setPulsing } = useRailActions();
+
   useMotionValueEvent(scrollYProgress, "change", (v) => {
-    setLitCount(STEP_THRESHOLDS.filter((t) => v >= t).length);
+    const count = STEP_THRESHOLDS.filter((t) => v >= t).length;
+    setLitCount(count);
+    // 장면 내부(0<v<0.98)에서는 마지막 점등 단계의 칩이 공명하고, 장면을 벗어나면 멈춘다
+    if (reduced || count === 0 || v >= 0.98) {
+      setPulsing(null);
+    } else {
+      setPulsing(railArtifacts[count - 1].id);
+    }
   });
 
   if (reduced) {

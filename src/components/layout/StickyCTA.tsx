@@ -1,10 +1,14 @@
 import { interviewForm, stickyCta } from "@/data/site";
+import { MobileChipDock } from "@/components/scroll/MobileChipDock";
 
 export function StickyCTA() {
   return (
     <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-ink/95 px-4 py-3 text-ivory shadow-soft backdrop-blur-xl lg:hidden">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3">
-        <p className="text-xs font-semibold leading-5 text-mist/75">{stickyCta.label}</p>
+        <div className="min-w-0">
+          <p className="truncate text-xs font-semibold leading-5 text-mist/75">{stickyCta.label}</p>
+          <MobileChipDock />
+        </div>
         <a
           href={interviewForm.url}
           target="_blank"

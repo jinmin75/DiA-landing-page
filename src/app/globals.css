@@ -53,3 +53,15 @@ a {
     scroll-padding-bottom: 88px;
   }
 }
+
+/* '남는 것' 레일 — 좁은 데스크톱(1024~1279px)·낮은 화면(높이 640px 이하)은 점 모드 */
+@media (min-width: 1024px) and (max-width: 1279px), (min-width: 1024px) and (max-height: 640px) {
+  .rail-label,
+  .rail-chip-label {
+    display: none;
+  }
+
+  .rail-chip:hover .rail-chip-label {
+    display: inline;
+  }
+}
