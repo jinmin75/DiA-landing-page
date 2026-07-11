@@ -36,8 +36,9 @@ DiA 랜딩페이지의 핵심 메시지는 "강의로 끝나지 않습니다 —
 | `ArtifactRailContext.tsx` | 칩 수집 상태(어떤 칩이 수집됐는지) 전역 공유. `collect(chipId)` 디스패치 | React context |
 | `ArtifactRail.tsx` | 데스크톱 좌측 고정 레일 UI. `aria-hidden`(장식 — 정보는 본문에 존재) | RailContext |
 | `MobileChipDock.tsx` | 모바일: 칩이 StickyCTA 바로 수집되는 도크 UI | RailContext, StickyCTA |
-| `useSectionProgress.ts` | 섹션 ref의 스크롤 진행률(0~1) 반환. Motion `useScroll` 래핑 | motion |
 | `CollectTrigger.tsx` | 섹션 통과 시점에 `collect()`를 1회 발화하는 헬퍼(뷰포트 교차 기반) | RailContext |
+
+(구현 확정: 당초 계획했던 `useSectionProgress` 래퍼는 장면마다 offset이 달라 실익이 없어 만들지 않는다 — 각 장면이 Motion `useScroll`을 직접 사용한다.)
 
 수정 대상 기존 파일: `Hero.tsx`·`HeroBackdrop.tsx`(장면 1), `Process.tsx`(장면 2), `SystemDepth.tsx`(장면 3), `ContactCTA.tsx`(장면 4), `StickyCTA.tsx`(모바일 도크 결합), `page.tsx`(프로바이더·레일 장착), `src/data/site.ts`(칩 상수), 나머지 섹션들(Reveal 래핑).
 
@@ -85,8 +86,8 @@ ContactCTA 뷰포트 진입 시: 데스크톱 — 레일 칩들이 CTA 카드 �
 
 | 환경 | 레일/도크 | 장면 2 고정 | 장면 1·3 | 전반 리빌 |
 | --- | --- | --- | --- | --- |
-| 데스크톱(≥1024px, 높이 ≥640px) | 좌측 레일(칩+라벨) | 300vh 고정 | 전체 | 전체 |
-| 노트북(높이 <640px) | 레일 아이콘 모드(점 4개, hover 시 라벨) | 동일 | 전체 | 전체 |
+| 데스크톱(≥1280px, 높이 ≥640px) | 좌측 레일(칩+라벨) | 300vh 고정 | 전체 | 전체 |
+| 좁은 데스크톱(1024~1279px)·노트북(높이 <640px) | 레일 아이콘 모드(점 4개, hover 시 라벨) — 본문과의 겹침 방지 | 동일 | 전체 | 전체 |
 | 모바일·태블릿(<1024px) | **StickyCTA 도크 수집**(칩이 하단 CTA 바에 아이콘으로 쌓임) | 200dvh 고정 | 전체 | 전체 |
 | 모션 축소 설정(`prefers-reduced-motion`) | 레일/도크 정적 표시(수집 완료 상태로 고정 노출) | 고정 해제, 정적 4카드 | 이동·확대 없이 **페이드 전용** | 페이드 전용 |
 | JS 미실행(noscript/일부 봇) | 미표시 | 정적 | 정적 | `<noscript>` CSS로 전 요소 즉시 표시 — 숨김 잔존 금지 |
@@ -118,11 +119,12 @@ ContactCTA 뷰포트 진입 시: 데스크톱 — 레일 칩들이 CTA 카드 �
 
 ## 10. 구현 순서 (커밋 단위)
 
-1. `feat: 스크롤 모션 인프라` — MotionProvider, Reveal, useSectionProgress + 전 섹션 진입 리빌.
-2. `feat: 히어로 스크롤 전환` — 장면 1.
-3. `feat: 진행 과정 스크롤리텔링` — 장면 2(레일 없이 점등까지).
-4. `feat: 남는 것 레일·모바일 도크` — RailContext, ArtifactRail, MobileChipDock, 수집 트리거, 장면 2 공명.
-5. `feat: 하이라이트·CTA 회수` — 장면 3·4 + noscript 안전장치.
+1. `feat: Motion 인프라` — MotionProvider + noscript 안전장치.
+2. `feat: 전 섹션 진입 리빌` — Reveal/RevealItem, Section 헤더 공용 적용.
+3. `feat: 히어로 스크롤 전환` — 장면 1.
+4. `feat: 진행 과정 스크롤리텔링` — 장면 2(레일 없이 점등까지).
+5. `feat: 남는 것 레일·모바일 도크` — RailContext, ArtifactRail, MobileChipDock, 수집 트리거, 장면 2 공명.
+6. `feat: 하이라이트·CTA 회수` — 장면 3·4.
 
 각 커밋은 독립 롤백 가능해야 하며, 커밋 전 빌드 게이트를 통과해야 한다.
 
