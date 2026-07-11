@@ -15,10 +15,11 @@ import { Process } from "@/components/sections/Process";
 import { Services } from "@/components/sections/Services";
 import { SessionTracks } from "@/components/sections/SessionTracks";
 import { SystemDepth } from "@/components/sections/SystemDepth";
+import { MotionProvider } from "@/components/scroll/MotionProvider";
 
 export default function Home() {
   return (
-    <>
+    <MotionProvider>
       <Header />
       <main>
         <Hero />
@@ -38,6 +39,6 @@ export default function Home() {
       </main>
       <Footer />
       <StickyCTA />
-    </>
+    </MotionProvider>
   );
 }

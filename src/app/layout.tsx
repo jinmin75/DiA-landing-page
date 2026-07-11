@@ -28,6 +28,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
           precedence="default"
         />
+        {/* JS 미실행 환경 안전장치 — 리빌 대상이 숨김 상태로 남지 않게 강제 표시 */}
+        <noscript>
+          <style>{`[data-reveal]{opacity:1 !important;transform:none !important}[data-scrollytelling]{height:auto !important}`}</style>
+        </noscript>
         {children}
       </body>
     </html>
