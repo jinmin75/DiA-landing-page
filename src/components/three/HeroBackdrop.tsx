@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { m, type MotionValue } from "motion/react";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 // Spline 런타임은 브라우저 전용 → SSR 비활성 + 동적 청크 분리로 초기 렌더 블로킹 방지
@@ -15,8 +16,9 @@ const SplineScene = dynamic(() => import("@/components/three/SplineScene"), {
  * 모션 축소 설정 시엔 무거운 Spline 대신 그라데이션 배경만 노출한다.
  * 캐릭터 시선이 마우스를 따라오도록 canvas는 포인터 이벤트를 받고,
  * 그라데이션·오버레이 레이어만 pointer-events-none으로 이벤트를 통과시킨다.
+ * scale: 히어로 스크럽 시 씬이 미세하게 물러나는 인상을 주는 스크롤 연동 값.
  */
-export function HeroBackdrop() {
+export function HeroBackdrop({ scale }: { scale?: MotionValue<number> }) {
   const reduced = useReducedMotion();
 
   return (
@@ -26,9 +28,9 @@ export function HeroBackdrop() {
 
       {/* Spline 씬 — 마우스 이벤트 수신(시선 추적) */}
       {!reduced && (
-        <div className="absolute inset-0">
+        <m.div className="absolute inset-0" style={scale ? { scale } : undefined}>
           <SplineScene />
-        </div>
+        </m.div>
       )}
 
       {/* 가독성 오버레이 — 이벤트는 통과시켜 canvas의 마우스 추적을 막지 않는다 */}

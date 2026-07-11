@@ -1,15 +1,51 @@
+"use client";
+
+import { useRef } from "react";
+import { m, useScroll, useTransform } from "motion/react";
 import { heroCopy, interviewForm } from "@/data/site";
 import { HeroBackdrop } from "@/components/three/HeroBackdrop";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 
+/**
+ * 장면 1 — 히어로 스크럽 전환. 히어로를 지나는 스크롤 진행률(0~1)에 따라
+ * 3D 씬이 물러나고(scale·어둠 오버레이) 카피가 밀려 나간다. 역스크롤 시 역재생.
+ * 모션 축소 설정 시 스크럽 바인딩 자체를 걸지 않는다(정적 히어로).
+ */
 export function Hero() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const reduced = useReducedMotion();
+
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start start", "end start"],
+  });
+
+  const sceneScale = useTransform(scrollYProgress, [0, 1], [1, 1.06]);
+  const dimOpacity = useTransform(scrollYProgress, [0, 1], [0, 0.5]);
+  const copyY = useTransform(scrollYProgress, [0, 1], [0, -40]);
+  const copyOpacity = useTransform(scrollYProgress, [0, 1], [1, 0]);
+
   return (
     <section
+      ref={sectionRef}
       id="home"
       className="relative isolate overflow-hidden bg-[#141d33] text-ivory"
     >
-      <HeroBackdrop />
+      <HeroBackdrop scale={reduced ? undefined : sceneScale} />
 
-      <div className="pointer-events-none relative z-10 mx-auto flex min-h-[86vh] max-w-7xl flex-col justify-center px-5 py-24 sm:px-8 lg:py-32">
+      {/* 스크롤 시 멀어지는 인상을 주는 어둠 오버레이 */}
+      {!reduced && (
+        <m.div
+          aria-hidden="true"
+          style={{ opacity: dimOpacity }}
+          className="pointer-events-none absolute inset-0 z-[5] bg-[#0c1322]"
+        />
+      )}
+
+      <m.div
+        style={reduced ? undefined : { y: copyY, opacity: copyOpacity }}
+        className="pointer-events-none relative z-10 mx-auto flex min-h-[86vh] max-w-7xl flex-col justify-center px-5 py-24 sm:px-8 lg:py-32"
+      >
         <div className="pointer-events-auto max-w-3xl">
           <p className="inline-block rounded-full border border-ivory/20 bg-white/5 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-ivory/80 backdrop-blur-sm sm:text-xs">
             {heroCopy.announcement}
@@ -44,7 +80,7 @@ export function Hero() {
             </a>
           </div>
         </div>
-      </div>
+      </m.div>
     </section>
   );
 }
