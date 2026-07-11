@@ -1,4 +1,5 @@
 ﻿import type { ReactNode } from "react";
+import { Reveal } from "@/components/scroll/Reveal";
 
 type SectionProps = {
   id?: string;
@@ -20,7 +21,7 @@ export function Section({ id, eyebrow, title, description, children, tone = "lig
     <section id={id} className={`${toneClass[tone]} px-5 py-20 sm:px-8 lg:py-28`}>
       <div className="mx-auto max-w-7xl">
         {(eyebrow || title || description) && (
-          <div className="mb-12 max-w-3xl">
+          <Reveal className="mb-12 max-w-3xl">
             {eyebrow && (
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-teal">
                 {eyebrow}
@@ -32,7 +33,7 @@ export function Section({ id, eyebrow, title, description, children, tone = "lig
               </h2>
             )}
             {description && <p className="mt-5 text-lg leading-8 opacity-75">{description}</p>}
-          </div>
+          </Reveal>
         )}
         {children}
       </div>
