@@ -58,7 +58,7 @@ export function Process() {
   }
 
   return (
-    <div ref={wrapperRef} id="process" data-scrollytelling className="relative h-[200dvh] lg:h-[300vh]">
+    <div ref={wrapperRef} id="process" data-scrollytelling className="relative min-h-[200dvh] lg:min-h-[300vh]">
       <section className="sticky top-0 flex min-h-screen items-center bg-ivory px-5 py-16 text-ink sm:px-8">
         <div className="mx-auto w-full max-w-7xl">
           <ProcessHeader />
@@ -90,8 +90,9 @@ function ProcessHeader() {
 function ProcessCard({ step, lit }: { step: ProcessStep; lit: boolean }) {
   return (
     <m.article
-      // initial={false}: SSR HTML을 완전 표시 상태로 내보내 JS 미실행 환경에서도 내용이 보이게 한다
+      // initial={false}: SSR에는 animate 목표값이 직렬화된다(미점등 0.3) — JS 미실행 복원은 data-reveal + noscript CSS가 담당
       initial={false}
+      data-reveal
       animate={{ opacity: lit ? 1 : 0.3, y: lit ? 0 : 12 }}
       transition={{ duration: 0.45, ease: EASE_OUT }}
       className="rounded-lg border border-ink/10 bg-white p-6"

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { MotionProvider } from "@/components/scroll/MotionProvider";
 
 export const metadata: Metadata = {
   title: "DiA AI Edu. Solution | AI 교육·컨설팅·업무자동화",
@@ -32,7 +33,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <noscript>
           <style>{`[data-reveal]{opacity:1 !important;transform:none !important}[data-scrollytelling]{height:auto !important}`}</style>
         </noscript>
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );
