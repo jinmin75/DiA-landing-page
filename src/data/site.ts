@@ -5,15 +5,16 @@ export const navItems = [
   { label: "제공 내용", href: "#services" },
   { label: "적용 사례", href: "#portfolio" },
   { label: "진행 과정", href: "#process" },
+  { label: "팀 소개", href: "#team" },
   { label: "문의", href: "#contact" },
 ];
 
 export const heroCopy = {
   announcement: "교육·사역·공공·비즈니스를 위한 DiA",
   eyebrow: "AI 교육과 업무자동화 컨설팅",
-  title: "AI를 현장에서 최적의 방식으로 활용할 수 있도록 돕습니다.",
+  title: "AI가 막막하신가요? DiA와 함께 해결하시죠.",
   description:
-    "강의로 끝나지 않습니다. 교육, 업무 진단, 템플릿, 자동화 기준을 현장에 맞게 정리해 드립니다.",
+    "강의로 끝나지 않습니다. 교육, 업무 진단, 템플릿, 자동화 기준을 현장에 맞게 도와드립니다.",
   primaryCta: "상담 문의하기",
   secondaryCta: "분야별 교육 보기",
 };
@@ -60,9 +61,9 @@ export const sectionCopy = {
   },
   founder: {
     eyebrow: "팀 소개",
-    title: "DiA는 현장의 언어로 설명합니다.",
+    title: "저희의 경험이 DiA의 교육을 만듭니다.",
     description:
-      "교육, 연구, 운영, 사역 경험을 바탕으로 실제로 쓰이는 AI 활용법을 만듭니다.",
+      "다년간 교육, 연구, 운영, 사역의 현장에서 쌓은 경험을 기반으로 접근합니다.",
   },
 };
 
@@ -401,7 +402,7 @@ export const portfolioSignals = [
     tags: ["중고생", "학습역량", "자기주도학습"],
   },
   {
-    title: "청년 포트폴리오·Notion 정리",
+    title: "청년 포트폴리오·Notion 활용",
     detail: "청년과 예비 취업자의 경험을 Notion 포트폴리오와 경력 자료로 정리합니다.",
     tags: ["Notion", "포트폴리오", "청년교육"],
   },
@@ -458,11 +459,30 @@ export const principles = [
   "자동화보다 책임 있는 검토 기준을 중요하게 생각합니다.",
 ];
 
-export const founderPoints = [
-  "교육, 연구, 복지, 사역을 직접 해 본 경험으로 이해합니다.",
-  "AI를 수업, 행정, 연구, 콘텐츠 업무에 맞게 풀어냅니다.",
-  "듣는 분이 이해하고 계속 쓸 수 있는 말로 설명합니다.",
-];
+export const teamMembers = [
+  {
+    name: "이진민",
+    label: "DiA 공동대표 · CTO",
+    siteName: "함께하는 AI 인문학",
+    description: "기술이 빨라질수록 사람을 더 오래 묻는 신학·AI·교육 블로그",
+    url: "https://jinminlee.com/",
+    image: "/images/team-jinmin-lee.webp",
+    imageAlt: "DiA 공동대표 이진민 프로필 사진",
+    imageFit: "cover",
+    imageScale: 1,
+  },
+  {
+    name: "최종학",
+    label: "DiA 공동대표 ·  CSO",
+    siteName: "Kyle Choi Notes",
+    description: "두려움도 맹신도 없이 AI를 일과 삶에 적용하고 검증하는 기록",
+    url: "https://kylechoi.com/",
+    image: "/images/team-kyle-choi.webp",
+    imageAlt: "DiA 공동대표 최종학 프로필 사진",
+    imageFit: "contain",
+    imageScale: 1.1,
+  },
+] as const;
 
 export const contactCopy = {
   title: "우리 조직에 맞는 AI 교육이 필요하신가요?",

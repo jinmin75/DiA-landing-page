@@ -64,6 +64,13 @@ Create a brand landing page that quickly explains:
 11. Contact CTA
 12. Footer
 
+## Current Team
+
+- 이진민 — 개인 블로그: https://jinminlee.com/
+- 최종학 (Kyle Choi) — 개인 블로그: https://kylechoi.com/
+
+The Founder / Team section should identify both current members and provide a clear external link to each member's blog.
+
 ## Tone
 
 Use Korean polite style. Keep the tone professional, calm, credible, practical, and warm. Avoid exaggerated startup language, excessive futurism, cyberpunk imagery, and tool-list pages.
