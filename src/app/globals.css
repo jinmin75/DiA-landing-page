@@ -28,6 +28,11 @@ body {
   overflow-wrap: break-word;
 }
 
+/* Keep section headings clear of the sticky header after navigation clicks. */
+main > [id] {
+  scroll-margin-top: 9.5rem;
+}
+
 /* 제목 행 길이 균형 — 어색한 줄바꿈 방지 */
 h1,
 h2,
@@ -52,6 +57,13 @@ a {
   html {
     scroll-padding-bottom: 88px;
   }
+
+  /* 모바일에서는 콘텐츠를 숨겼다가 나타내지 않고 즉시 표시한다. */
+  [data-reveal],
+  [data-process-card] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 /* '남는 것' 레일 — 일반 데스크톱(1024~1679px)·낮은 화면(높이 640px 이하)은 점 모드 */
@@ -63,5 +75,11 @@ a {
 
   .rail-chip:hover .rail-chip-label {
     display: inline;
+  }
+}
+
+@media (min-width: 1024px) {
+  main > [id] {
+    scroll-margin-top: 7.5rem;
   }
 }

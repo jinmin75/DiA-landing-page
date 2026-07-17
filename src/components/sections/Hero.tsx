@@ -28,7 +28,6 @@ export function Hero() {
     setVisible(v >= 0.6);
   });
 
-  const sceneScale = useTransform(scrollYProgress, [0, 1], [1, 1.06]);
   const dimOpacity = useTransform(scrollYProgress, [0, 1], [0, 0.5]);
   const copyY = useTransform(scrollYProgress, [0, 1], [0, -40]);
   const copyOpacity = useTransform(scrollYProgress, [0, 1], [1, 0]);
@@ -39,7 +38,7 @@ export function Hero() {
       id="home"
       className="relative isolate overflow-hidden bg-[#141d33] text-ivory"
     >
-      <HeroBackdrop scale={reduced ? undefined : sceneScale} />
+      <HeroBackdrop />
 
       {/* 스크롤 시 멀어지는 인상을 주는 어둠 오버레이 */}
       {!reduced && (

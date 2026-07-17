@@ -8,8 +8,8 @@ export function Header() {
   const sectionNavItems = navItems.slice(1);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-ink/10 bg-[#fbfaf6]/95 text-ink backdrop-blur-xl">
-      <div className="border-b border-ink/10 bg-ink px-5 py-2 text-ivory sm:px-8">
+    <header className="sticky top-0 z-50 border-b border-ink/10 bg-[#fbfaf6] text-ink lg:bg-[#fbfaf6]/95 lg:backdrop-blur-xl">
+      <div className="border-b border-ink/10 bg-ink px-5 py-1.5 text-ivory sm:px-8 sm:py-2">
         <div className="mx-auto flex max-w-7xl items-center justify-center gap-3 text-center text-xs font-semibold sm:text-sm">
           <span className="hidden size-2 rounded-full bg-[#F5A000] sm:inline-block" />
           <span>DiA AI 교육·컨설팅 안내</span>
@@ -18,7 +18,7 @@ export function Header() {
           </Link>
         </div>
       </div>
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-5 sm:h-20 sm:px-8">
         <Link href="/#home" className="flex min-w-0 items-center" aria-label="DiA home">
           <Image
             src="/images/dia-logo-official.png"
@@ -26,7 +26,7 @@ export function Header() {
             width={1683}
             height={1014}
             priority
-            className="h-14 w-auto sm:h-16"
+            className="h-11 w-auto sm:h-16"
           />
         </Link>
         <nav className="hidden items-center gap-6 lg:flex" aria-label="주요 섹션">
@@ -50,7 +50,7 @@ export function Header() {
         </a>
       </div>
       <nav
-        className="flex gap-2 overflow-x-auto border-t border-ink/10 bg-white px-5 py-2 sm:px-8 lg:hidden"
+        className="flex gap-2 overflow-x-auto border-t border-ink/10 bg-white px-5 py-1.5 sm:px-8 sm:py-2 lg:hidden"
         aria-label="모바일 섹션 이동"
       >
         {sectionNavItems.map((item) => (

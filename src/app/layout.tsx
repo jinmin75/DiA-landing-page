@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "DiA AI Edu. Solution | AI 교육·컨설팅·업무자동화",
     description:
-      "AI를 실제 업무 언어로 바꾸고, 교육 뒤에 바로 쓸 자료를 남깁니다.",
+      "AI를 실제 업무 파트너로!, 교육 뒤에 바로 쓸 워크플로우로!.",
     type: "website",
     locale: "ko_KR",
   },
