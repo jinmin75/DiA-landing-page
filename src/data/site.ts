@@ -468,8 +468,6 @@ export const teamMembers = [
     url: "https://jinminlee.com/",
     image: "/images/team-jinmin-lee.webp",
     imageAlt: "DiA 공동대표 이진민 프로필 사진",
-    imageFit: "cover",
-    imageScale: 1,
   },
   {
     name: "최종학",
@@ -477,10 +475,8 @@ export const teamMembers = [
     siteName: "Kyle Choi Notes",
     description: "두려움도 맹신도 없이 AI를 일과 삶에 적용하고 검증하는 기록",
     url: "https://kylechoi.com/",
-    image: "/images/team-kyle-choi.webp",
+    image: "/images/team-kyle-choi-card.webp",
     imageAlt: "DiA 공동대표 최종학 프로필 사진",
-    imageFit: "contain",
-    imageScale: 1.1,
   },
 ] as const;
 

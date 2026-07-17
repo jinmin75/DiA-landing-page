@@ -30,30 +30,12 @@ export function FounderTeam() {
               <RevealItem key={member.name} className="h-full">
                 <article className="group flex h-full flex-col overflow-hidden rounded-lg border border-white/10 bg-white/[0.06]">
                   <div className="relative aspect-square overflow-hidden bg-white/[0.04]">
-                    {member.imageFit === "contain" ? (
-                      <Image
-                        src={member.image}
-                        alt=""
-                        fill
-                        aria-hidden="true"
-                        sizes="(min-width: 1024px) 26vw, (min-width: 640px) 50vw, 100vw"
-                        className="scale-110 object-cover opacity-55 blur-xl"
-                      />
-                    ) : null}
                     <Image
                       src={member.image}
                       alt={member.imageAlt}
                       fill
                       sizes="(min-width: 1024px) 26vw, (min-width: 640px) 50vw, 100vw"
-                      style={{
-                        transform: `scale(${member.imageScale})`,
-                        transformOrigin: "center top",
-                      }}
-                      className={
-                        member.imageFit === "contain"
-                          ? "object-contain object-center"
-                          : "object-cover object-top"
-                      }
+                      className="object-cover object-top"
                     />
                   </div>
                   <div className="flex flex-1 flex-col p-6">
