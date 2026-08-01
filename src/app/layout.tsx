@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/images/dia-favicon.png",
   },
+  verification: {
+    other: { "naver-site-verification": "2100419cd9630a8eb8523bae8b45ef56d116162e" },
+  },
   openGraph: {
     title: "DiA AI Edu. Solution | AI 교육·컨설팅·업무자동화",
     description:
